@@ -1,0 +1,7 @@
+{
+  "name": "Ideal Tracker Rastreamento",
+  "description": "A high-performance landing page for a vehicle tracking service, featuring real-time monitoring, AI support assistant, and seamless WhatsApp integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
